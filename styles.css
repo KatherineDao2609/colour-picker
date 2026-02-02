@@ -1,0 +1,419 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
+    overflow: hidden;
+}
+
+.colour-changer {
+    background-color: #3a87fd;
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+.color-picker {
+    position: absolute;
+    backdrop-filter: blur(40.774px);
+    background: rgba(21, 21, 21, 0.85);
+    height: 656px;
+    left: 525px;
+    border-radius: 13px;
+    box-shadow: 0px 10px 60px 0px rgba(0, 0, 0, 0.1);
+    top: 184px;
+    width: 390px;
+}
+
+/* Header */
+.header {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    left: 20px;
+    right: 20px;
+    top: 20px;
+}
+
+.eyedropper-icon {
+    height: 18.834px;
+    position: relative;
+    flex-shrink: 0;
+    width: 18.962px;
+}
+
+.eyedropper-icon img {
+    display: block;
+    max-width: none;
+    width: 100%;
+    height: 100%;
+}
+
+.header-title {
+    font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 600;
+    line-height: 22px;
+    font-style: normal;
+    position: relative;
+    flex-shrink: 0;
+    font-size: 17px;
+    text-align: center;
+    color: #ffffff;
+    letter-spacing: -0.408px;
+}
+
+.close-icon {
+    position: relative;
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+}
+
+.close-icon img {
+    display: block;
+    max-width: none;
+    width: 100%;
+    height: 100%;
+}
+
+/* Segmented Picker */
+.segmented-picker {
+    position: absolute;
+    background: rgba(118, 118, 128, 0.24);
+    display: flex;
+    height: 32.002px;
+    align-items: flex-start;
+    left: 16px;
+    overflow: hidden;
+    padding: 2px;
+    right: 16px;
+    border-radius: 8.91px;
+    top: 70px;
+}
+
+.segmented-option {
+    flex: 1 0 0;
+    height: 100%;
+    min-height: 1px;
+    min-width: 1px;
+    position: relative;
+}
+
+.segmented-option.active {
+    background: #636366;
+    border: 0.5px solid rgba(0, 0, 0, 0.04);
+    border-radius: 6.93px;
+}
+
+.segmented-text {
+    position: absolute;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, sans-serif;
+    height: 16px;
+    justify-content: center;
+    line-height: 0;
+    left: 8px;
+    font-style: normal;
+    right: 8px;
+    font-size: 13px;
+    text-align: center;
+    color: #ffffff;
+    top: 50%;
+    letter-spacing: -0.08px;
+}
+
+.segmented-option.active .segmented-text {
+    font-weight: 600;
+}
+
+.segmented-option:not(.active) .segmented-text {
+    font-weight: 500;
+}
+
+.segmented-text p {
+    line-height: 20px;
+    white-space: pre-wrap;
+}
+
+/* Color Selector */
+.color-selector {
+    position: absolute;
+    transform: translateX(-50%);
+    height: 280px;
+    left: calc(50% - 0.5px);
+    overflow: hidden;
+    border-radius: 8px;
+    top: 126px;
+    width: 343px;
+}
+
+.color-blocks {
+    position: absolute;
+    transform: translateX(-50%);
+    left: 50%;
+    top: 0;
+}
+
+.color-block {
+    position: absolute;
+    transform: translateX(-50%);
+    width: 29px;
+    height: 28px;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.color-selection {
+    position: absolute;
+    transform: translateX(-50%);
+    border: 3px solid #ffffff;
+    left: calc(50% + 128.5px);
+    border-radius: 2px;
+    width: 28px;
+    height: 28px;
+    top: 168px;
+    pointer-events: none;
+}
+
+/* Opacity Meter */
+.opacity-meter {
+    position: absolute;
+    height: 84px;
+    left: 16px;
+    right: 16px;
+    top: 436px;
+}
+
+.opacity-label {
+    position: absolute;
+    font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 600;
+    line-height: 18px;
+    left: 3px;
+    font-style: normal;
+    font-size: 13px;
+    color: rgba(235, 235, 245, 0.6);
+    top: 0;
+    letter-spacing: -0.078px;
+}
+
+.opacity-slider-container {
+    position: absolute;
+    height: 36px;
+    left: 3px;
+    right: 3px;
+    top: 23px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.opacity-slider {
+    position: relative;
+    height: 36px;
+    flex: 1;
+    border-radius: 18px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.tiled-background {
+    position: absolute;
+    background-size: 24px 24px;
+    background-position: top left;
+    inset: 0;
+    border-radius: 18px;
+    background-image: url('https://www.figma.com/api/mcp/asset/c12ca103-d084-4bd0-8965-52c8a34f7e38');
+}
+
+.opacity-gradient {
+    position: absolute;
+    background: linear-gradient(to right, rgba(58, 135, 253, 0), #3a87fd 85.487%);
+    inset: 0;
+    border-radius: 18px;
+}
+
+.opacity-selector {
+    position: absolute;
+    transform: translateY(-50%);
+    right: 2px;
+    width: 32px;
+    height: 32px;
+    top: 50%;
+}
+
+.opacity-selector > div {
+    position: absolute;
+    inset: -9.38%;
+}
+
+.opacity-selector img {
+    display: block;
+    max-width: none;
+    width: 100%;
+    height: 100%;
+}
+
+.opacity-value {
+    position: relative;
+    background: #1c1c1e;
+    height: 36px;
+    overflow: hidden;
+    border-radius: 8px;
+    width: 75px;
+    flex-shrink: 0;
+}
+
+.opacity-value p {
+    position: absolute;
+    font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 600;
+    line-height: 22px;
+    left: 18.67%;
+    font-style: normal;
+    right: 18.67%;
+    font-size: 17px;
+    text-align: center;
+    color: #ffffff;
+    top: calc(50% - 11px);
+    letter-spacing: -0.408px;
+}
+
+.bottom-divider {
+    position: absolute;
+    background: #38383a;
+    bottom: 0;
+    height: 2px;
+    left: 0;
+    right: 0;
+    border-radius: 1px;
+}
+
+/* Saved Swatch Selector */
+.saved-swatch-selector {
+    position: absolute;
+    height: 72px;
+    left: 19px;
+    right: 16px;
+    top: 544px;
+}
+
+.swatch-preview {
+    position: absolute;
+    background: #000000;
+    left: 0;
+    border-radius: 10px;
+    width: 72px;
+    height: 72px;
+    top: 0;
+}
+
+.saved-swatches {
+    position: absolute;
+    height: 72px;
+    left: 96px;
+    right: 0;
+    top: 0;
+}
+
+.saved-swatch {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    width: 30px;
+    height: 30px;
+    border-radius: 15px;
+}
+
+.saved-swatch:nth-child(1) {
+    left: calc(10% - 5.9px);
+    top: calc(50% - 21px);
+}
+
+.saved-swatch:nth-child(2) {
+    left: calc(10% - 5.9px);
+    top: calc(50% + 21px);
+}
+
+.saved-swatch:nth-child(3) {
+    left: calc(30% - 2.7px);
+    top: calc(50% - 21px);
+}
+
+.saved-swatch:nth-child(4) {
+    left: calc(30% - 2.7px);
+    top: calc(50% + 21px);
+}
+
+.saved-swatch:nth-child(5) {
+    left: calc(50% + 0.5px);
+    top: calc(50% - 21px);
+}
+
+.saved-swatch:nth-child(6) {
+    left: calc(50% + 0.5px);
+    top: calc(50% + 21px);
+}
+
+.saved-swatch:nth-child(7) {
+    left: calc(70% + 2.7px);
+    top: calc(50% - 21px);
+}
+
+.saved-swatch:nth-child(8) {
+    left: calc(70% + 2.7px);
+    top: calc(50% + 21px);
+}
+
+.saved-swatch:nth-child(9) {
+    left: calc(90% + 5.9px);
+    top: calc(50% - 21px);
+}
+
+.saved-swatch:nth-child(10) {
+    left: calc(90% + 5.9px);
+    top: calc(50% + 21px);
+}
+
+.saved-swatch-inner {
+    position: absolute;
+    background: #ffffff;
+    inset: 13.33%;
+    border-radius: 11px;
+}
+
+.selected-border {
+    position: absolute;
+    border: 3px solid #ffffff;
+    inset: 0;
+    border-radius: 15px;
+}
+
+.add-icon img {
+    display: block;
+    max-width: none;
+    width: 100%;
+    height: 100%;
+}
+
+/* Bottom Arrow */
+.bottom-arrow {
+    position: absolute;
+    transform: translateX(-50%);
+    bottom: -13px;
+    height: 12.999px;
+    left: calc(50% - 0.5px);
+    width: 47px;
+}
+
+.bottom-arrow img {
+    display: block;
+    max-width: none;
+    width: 100%;
+    height: 100%;
+}

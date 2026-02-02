@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Changer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="colour-changer" data-name="colour changer">
+        <div class="color-picker" data-name="ColorPicker">
+            <!-- Header -->
+            <div class="header" data-name="Header">
+                <div class="eyedropper-icon" data-name="SF Symbol / eyedropper">
+                    <img src="https://www.figma.com/api/mcp/asset/85454148-6c0a-4322-9e15-e3b5ba8797cb" alt="Eyedropper">
+                </div>
+                <p class="header-title">Colors</p>
+                <div class="close-icon" data-name="Close">
+                    <img src="https://www.figma.com/api/mcp/asset/15e1a6bb-ca1d-482f-855e-c27844add71d" alt="Close">
+                </div>
+            </div>
+
+            <!-- Segmented Picker -->
+            <div class="segmented-picker" data-name="SegmentedPicker">
+                <div class="segmented-option active" data-name="_SegmentedPicker-option">
+                    <div class="segmented-text">
+                        <p>On</p>
+                    </div>
+                </div>
+                <div class="segmented-option" data-name="_SegmentedPicker-option">
+                    <div class="segmented-text">
+                        <p>Off</p>
+                    </div>
+                </div>
+                <div class="segmented-option" data-name="_SegmentedPicker-option">
+                    <div class="segmented-text">
+                        <p>Off</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Color Selector -->
+            <div class="color-selector" data-name="Color Selector">
+                <div class="color-blocks" data-name="Color Blocks">
+                    <!-- Row 1: Grayscale -->
+                    <div class="color-block" style="background-color: #000000; left: calc(50% + 157px); top: 0;"></div>
+                    <div class="color-block" style="background-color: #333333; left: calc(50% + 128.5px); top: 0;"></div>
+                    <div class="color-block" style="background-color: #474747; left: calc(50% + 100px); top: 0;"></div>
+                    <div class="color-block" style="background-color: #5c5c5c; left: calc(50% + 71.5px); top: 0;"></div>
+                    <div class="color-block" style="background-color: #707070; left: calc(50% + 43px); top: 0;"></div>
+                    <div class="color-block" style="background-color: #858585; left: calc(50% + 14.5px); top: 0;"></div>
+                    <div class="color-block" style="background-color: #999999; left: calc(50% - 14px); top: 0;"></div>
+                    <div class="color-block" style="background-color: #adadad; left: calc(50% - 42.5px); top: 0;"></div>
+                    <div class="color-block" style="background-color: #c2c2c2; left: calc(50% - 71px); top: 0;"></div>
+                    <div class="color-block" style="background-color: #d6d6d6; left: calc(50% - 100px); top: 0;"></div>
+                    <div class="color-block" style="background-color: #ebebeb; left: calc(50% - 128.5px); top: 0;"></div>
+                    <div class="color-block" style="background-color: #fefffe; left: calc(50% - 157px); top: 0;"></div>
+
+                    <!-- Row 2 -->
+                    <div class="color-block" style="background-color: #00374a; left: calc(50% + 157px); top: 28px;"></div>
+                    <div class="color-block" style="background-color: #011d57; left: calc(50% + 128.5px); top: 28px;"></div>
+                    <div class="color-block" style="background-color: #11053b; left: calc(50% + 100px); top: 28px;"></div>
+                    <div class="color-block" style="background-color: #2e063d; left: calc(50% + 71px); top: 28px;"></div>
+                    <div class="color-block" style="background-color: #3c071b; left: calc(50% + 42.5px); top: 28px;"></div>
+                    <div class="color-block" style="background-color: #5c0701; left: calc(50% + 14.5px); top: 28px;"></div>
+                    <div class="color-block" style="background-color: #5a1c00; left: calc(50% - 14px); top: 28px;"></div>
+                    <div class="color-block" style="background-color: #583300; left: calc(50% - 42.5px); top: 28px;"></div>
+                    <div class="color-block" style="background-color: #563d00; left: calc(50% - 71px); top: 28px;"></div>
+                    <div class="color-block" style="background-color: #666100; left: calc(50% - 100px); top: 28px;"></div>
+                    <div class="color-block" style="background-color: #4f5504; left: calc(50% - 128.5px); top: 28px;"></div>
+                    <div class="color-block" style="background-color: #263e0f; left: calc(50% - 157px); top: 28px;"></div>
+
+                    <!-- Row 3 -->
+                    <div class="color-block" style="background-color: #004d65; left: calc(50% + 157px); top: 56px;"></div>
+                    <div class="color-block" style="background-color: #012f7b; left: calc(50% + 128.5px); top: 56px;"></div>
+                    <div class="color-block" style="background-color: #1a0a52; left: calc(50% + 100px); top: 56px;"></div>
+                    <div class="color-block" style="background-color: #450d59; left: calc(50% + 71.5px); top: 56px;"></div>
+                    <div class="color-block" style="background-color: #551029; left: calc(50% + 43px); top: 56px;"></div>
+                    <div class="color-block" style="background-color: #831100; left: calc(50% + 14.5px); top: 56px;"></div>
+                    <div class="color-block" style="background-color: #7b2900; left: calc(50% - 14px); top: 56px;"></div>
+                    <div class="color-block" style="background-color: #7a4a00; left: calc(50% - 42.5px); top: 56px;"></div>
+                    <div class="color-block" style="background-color: #785800; left: calc(50% - 71.5px); top: 56px;"></div>
+                    <div class="color-block" style="background-color: #8d8602; left: calc(50% - 100px); top: 56px;"></div>
+                    <div class="color-block" style="background-color: #6f760a; left: calc(50% - 128.5px); top: 56px;"></div>
+                    <div class="color-block" style="background-color: #38571a; left: calc(50% - 157px); top: 56px;"></div>
+
+                    <!-- Row 4 -->
+                    <div class="color-block" style="background-color: #016e8f; left: calc(50% + 157px); top: 84px;"></div>
+                    <div class="color-block" style="background-color: #0042a9; left: calc(50% + 128.5px); top: 84px;"></div>
+                    <div class="color-block" style="background-color: #2c0977; left: calc(50% + 100px); top: 84px;"></div>
+                    <div class="color-block" style="background-color: #61187c; left: calc(50% + 71.5px); top: 84px;"></div>
+                    <div class="color-block" style="background-color: #791a3d; left: calc(50% + 43px); top: 84px;"></div>
+                    <div class="color-block" style="background-color: #b51a00; left: calc(50% + 14.5px); top: 84px;"></div>
+                    <div class="color-block" style="background-color: #ad3e00; left: calc(50% - 14px); top: 84px;"></div>
+                    <div class="color-block" style="background-color: #a96800; left: calc(50% - 42.5px); top: 84px;"></div>
+                    <div class="color-block" style="background-color: #a67b01; left: calc(50% - 71.5px); top: 84px;"></div>
+                    <div class="color-block" style="background-color: #c4bc00; left: calc(50% - 100px); top: 84px;"></div>
+                    <div class="color-block" style="background-color: #9ba50e; left: calc(50% - 128.5px); top: 84px;"></div>
+                    <div class="color-block" style="background-color: #4e7a27; left: calc(50% - 157px); top: 84px;"></div>
+
+                    <!-- Row 5 -->
+                    <div class="color-block" style="background-color: #008cb4; left: calc(50% + 157px); top: 112px;"></div>
+                    <div class="color-block" style="background-color: #0056d6; left: calc(50% + 128.5px); top: 112px;"></div>
+                    <div class="color-block" style="background-color: #371a94; left: calc(50% + 100px); top: 112px;"></div>
+                    <div class="color-block" style="background-color: #7a219e; left: calc(50% + 71.5px); top: 112px;"></div>
+                    <div class="color-block" style="background-color: #99244f; left: calc(50% + 43px); top: 112px;"></div>
+                    <div class="color-block" style="background-color: #e22400; left: calc(50% + 14.5px); top: 112px;"></div>
+                    <div class="color-block" style="background-color: #da5100; left: calc(50% - 14px); top: 112px;"></div>
+                    <div class="color-block" style="background-color: #d38301; left: calc(50% - 42.5px); top: 112px;"></div>
+                    <div class="color-block" style="background-color: #d19d01; left: calc(50% - 71.5px); top: 112px;"></div>
+                    <div class="color-block" style="background-color: #f5ec00; left: calc(50% - 100px); top: 112px;"></div>
+                    <div class="color-block" style="background-color: #c3d117; left: calc(50% - 128.5px); top: 112px;"></div>
+                    <div class="color-block" style="background-color: #669d34; left: calc(50% - 157px); top: 112px;"></div>
+
+                    <!-- Row 6 -->
+                    <div class="color-block" style="background-color: #00a1d8; left: calc(50% + 157px); top: 140px;"></div>
+                    <div class="color-block" style="background-color: #0061fd; left: calc(50% + 128.5px); top: 140px;"></div>
+                    <div class="color-block" style="background-color: #4d22b2; left: calc(50% + 100px); top: 140px;"></div>
+                    <div class="color-block" style="background-color: #982abc; left: calc(50% + 71.5px); top: 140px;"></div>
+                    <div class="color-block" style="background-color: #b92d5d; left: calc(50% + 43px); top: 140px;"></div>
+                    <div class="color-block" style="background-color: #ff4015; left: calc(50% + 14px); top: 140px;"></div>
+                    <div class="color-block" style="background-color: #ff6a00; left: calc(50% - 14.5px); top: 140px;"></div>
+                    <div class="color-block" style="background-color: #ffab01; left: calc(50% - 42.5px); top: 140px;"></div>
+                    <div class="color-block" style="background-color: #fcc700; left: calc(50% - 71px); top: 140px;"></div>
+                    <div class="color-block" style="background-color: #fefb41; left: calc(50% - 99.5px); top: 140px;"></div>
+                    <div class="color-block" style="background-color: #d9ec37; left: calc(50% - 128px); top: 140px;"></div>
+                    <div class="color-block" style="background-color: #76bb40; left: calc(50% - 157px); top: 140px;"></div>
+
+                    <!-- Row 7 -->
+                    <div class="color-block" style="background-color: #01c7fc; left: calc(50% + 157px); top: 168px;"></div>
+                    <div class="color-block" style="background-color: #3a87fd; left: calc(50% + 128.5px); top: 168px;"></div>
+                    <div class="color-block" style="background-color: #5e30eb; left: calc(50% + 100px); top: 168px;"></div>
+                    <div class="color-block" style="background-color: #be38f3; left: calc(50% + 71.5px); top: 168px;"></div>
+                    <div class="color-block" style="background-color: #e63b7a; left: calc(50% + 43px); top: 168px;"></div>
+                    <div class="color-block" style="background-color: #fe6250; left: calc(50% + 14.5px); top: 168px;"></div>
+                    <div class="color-block" style="background-color: #fe8648; left: calc(50% - 14px); top: 168px;"></div>
+                    <div class="color-block" style="background-color: #feb43f; left: calc(50% - 42.5px); top: 168px;"></div>
+                    <div class="color-block" style="background-color: #fecb3e; left: calc(50% - 71.5px); top: 168px;"></div>
+                    <div class="color-block" style="background-color: #fff76b; left: calc(50% - 100px); top: 168px;"></div>
+                    <div class="color-block" style="background-color: #e4ef65; left: calc(50% - 128.5px); top: 168px;"></div>
+                    <div class="color-block" style="background-color: #96d35f; left: calc(50% - 157px); top: 168px;"></div>
+                    <div class="color-selection" data-name="Color Selection"></div>
+
+                    <!-- Row 8 -->
+                    <div class="color-block" style="background-color: #52d6fc; left: calc(50% + 157px); top: 196px;"></div>
+                    <div class="color-block" style="background-color: #74a7ff; left: calc(50% + 128.5px); top: 196px;"></div>
+                    <div class="color-block" style="background-color: #864ffd; left: calc(50% + 100px); top: 196px;"></div>
+                    <div class="color-block" style="background-color: #d357fe; left: calc(50% + 71.5px); top: 196px;"></div>
+                    <div class="color-block" style="background-color: #ee719e; left: calc(50% + 43px); top: 196px;"></div>
+                    <div class="color-block" style="background-color: #ff8c82; left: calc(50% + 14.5px); top: 196px;"></div>
+                    <div class="color-block" style="background-color: #fea57d; left: calc(50% - 14px); top: 196px;"></div>
+                    <div class="color-block" style="background-color: #fec777; left: calc(50% - 42.5px); top: 196px;"></div>
+                    <div class="color-block" style="background-color: #fed977; left: calc(50% - 71.5px); top: 196px;"></div>
+                    <div class="color-block" style="background-color: #fff994; left: calc(50% - 100px); top: 196px;"></div>
+                    <div class="color-block" style="background-color: #eaf28f; left: calc(50% - 128.5px); top: 196px;"></div>
+                    <div class="color-block" style="background-color: #b1dd8b; left: calc(50% - 157px); top: 196px;"></div>
+
+                    <!-- Row 9 -->
+                    <div class="color-block" style="background-color: #93e3fc; left: calc(50% + 157px); top: 224px;"></div>
+                    <div class="color-block" style="background-color: #a7c6ff; left: calc(50% + 128.5px); top: 224px;"></div>
+                    <div class="color-block" style="background-color: #b18cfe; left: calc(50% + 100px); top: 224px;"></div>
+                    <div class="color-block" style="background-color: #e292fe; left: calc(50% + 71.5px); top: 224px;"></div>
+                    <div class="color-block" style="background-color: #f4a4c0; left: calc(50% + 43px); top: 224px;"></div>
+                    <div class="color-block" style="background-color: #ffb5af; left: calc(50% + 14.5px); top: 224px;"></div>
+                    <div class="color-block" style="background-color: #ffc5ab; left: calc(50% - 14px); top: 224px;"></div>
+                    <div class="color-block" style="background-color: #fed9a8; left: calc(50% - 42.5px); top: 224px;"></div>
+                    <div class="color-block" style="background-color: #fde4a8; left: calc(50% - 71.5px); top: 224px;"></div>
+                    <div class="color-block" style="background-color: #fffbb9; left: calc(50% - 100px); top: 224px;"></div>
+                    <div class="color-block" style="background-color: #f1f7b7; left: calc(50% - 128.5px); top: 224px;"></div>
+                    <div class="color-block" style="background-color: #cde8b5; left: calc(50% - 157px); top: 224px;"></div>
+
+                    <!-- Row 10 -->
+                    <div class="color-block" style="background-color: #cbf0ff; left: calc(50% + 157px); top: 252px;"></div>
+                    <div class="color-block" style="background-color: #d2e2fe; left: calc(50% + 128.5px); top: 252px;"></div>
+                    <div class="color-block" style="background-color: #d8c9fe; left: calc(50% + 100px); top: 252px;"></div>
+                    <div class="color-block" style="background-color: #efcafe; left: calc(50% + 71.5px); top: 252px;"></div>
+                    <div class="color-block" style="background-color: #f9d3e0; left: calc(50% + 43px); top: 252px;"></div>
+                    <div class="color-block" style="background-color: #ffdad8; left: calc(50% + 14.5px); top: 252px;"></div>
+                    <div class="color-block" style="background-color: #ffe2d6; left: calc(50% - 14px); top: 252px;"></div>
+                    <div class="color-block" style="background-color: #feecd4; left: calc(50% - 42.5px); top: 252px;"></div>
+                    <div class="color-block" style="background-color: #fef1d5; left: calc(50% - 71.5px); top: 252px;"></div>
+                    <div class="color-block" style="background-color: #fdfbdd; left: calc(50% - 100px); top: 252px;"></div>
+                    <div class="color-block" style="background-color: #f6fadb; left: calc(50% - 128.5px); top: 252px;"></div>
+                    <div class="color-block" style="background-color: #deeed4; left: calc(50% - 157px); top: 252px;"></div>
+                </div>
+            </div>
+
+            <!-- Opacity Meter -->
+            <div class="opacity-meter" data-name="Opacity Meter">
+                <p class="opacity-label">OPACITY</p>
+                <div class="opacity-slider-container">
+                    <div class="opacity-slider" data-name="Opacity Slider">
+                        <div class="tiled-background" data-name="Tiled Background"></div>
+                        <div class="opacity-gradient" data-name="Opacity Slider"></div>
+                        <div class="opacity-selector" data-name="Opacity Selector">
+                            <img src="https://www.figma.com/api/mcp/asset/f17e03f5-2d1d-4b9b-a175-4ce77210e6d4" alt="Selector">
+                        </div>
+                    </div>
+                    <div class="opacity-value" data-name="Opacity">
+                        <p>100%</p>
+                    </div>
+                </div>
+                <div class="bottom-divider" data-name="Bottom Divider"></div>
+            </div>
+
+            <!-- Saved Swatch Selector -->
+            <div class="saved-swatch-selector" data-name="Saved Swatch Selector">
+                <div class="swatch-preview" data-name="Swatch Preview"></div>
+                <div class="saved-swatches" data-name="Saved Swatches">
+                    <div class="saved-swatch selected" data-name="Saved Swatch">
+                        <div class="saved-swatch-inner"></div>
+                        <div class="selected-border"></div>
+                    </div>
+                    <div class="saved-swatch" style="background-color: #ffab01;"></div>
+                    <div class="saved-swatch" style="background-color: #b18cfe;"></div>
+                    <div class="saved-swatch" style="background-color: #ff8c82;"></div>
+                    <div class="saved-swatch" style="background-color: #ee719e;"></div>
+                    <div class="saved-swatch" style="background-color: #ff4015;"></div>
+                    <div class="saved-swatch" style="background-color: #4d22b2;"></div>
+                    <div class="saved-swatch" style="background-color: #fe6250;"></div>
+                    <div class="saved-swatch" style="background-color: #d8c9fe;"></div>
+                    <div class="saved-swatch add-icon" data-name="Icon / Add">
+                        <img src="https://www.figma.com/api/mcp/asset/2be59ec1-9bde-462e-bf2b-a7f926b00604" alt="Add">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Arrow -->
+            <div class="bottom-arrow" data-name="Bottom Arrow">
+                <img src="https://www.figma.com/api/mcp/asset/cd6996aa-5337-4d5f-a58b-761fcced6c69" alt="Arrow">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // State management
+        let currentColor = '#3a87fd'; // Default color
+        let currentOpacity = 1; // Default opacity (100%)
+
+        // Get DOM elements
+        const colourChanger = document.querySelector('.colour-changer');
+        const colorBlocks = document.querySelectorAll('.color-block');
+        const colorSelection = document.querySelector('.color-selection');
+        const opacitySlider = document.querySelector('.opacity-slider');
+        const opacitySelector = document.querySelector('.opacity-selector');
+        const opacityValue = document.querySelector('.opacity-value p');
+        const opacityGradient = document.querySelector('.opacity-gradient');
+
+        // Helper function to convert hex to RGB
+        function hexToRgb(hex) {
+            const result = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
+            return result ? {
+                r: parseInt(result[1], 16),
+                g: parseInt(result[2], 16),
+                b: parseInt(result[3], 16)
+            } : null;
+        }
+
+        // Update background color
+        function updateBackgroundColor() {
+            const rgb = hexToRgb(currentColor);
+            if (rgb) {
+                const rgba = `rgba(${rgb.r}, ${rgb.g}, ${rgb.b}, ${currentOpacity})`;
+                colourChanger.style.backgroundColor = rgba;
+            }
+        }
+
+        // Update opacity gradient to match current color
+        function updateOpacityGradient() {
+            const rgb = hexToRgb(currentColor);
+            if (rgb) {
+                opacityGradient.style.background = 
+                    `linear-gradient(to right, rgba(${rgb.r}, ${rgb.g}, ${rgb.b}, 0), ${currentColor} 85.487%)`;
+            }
+        }
+
+        // Update opacity value display
+        function updateOpacityValue() {
+            const percentage = Math.round(currentOpacity * 100);
+            opacityValue.textContent = `${percentage}%`;
+        }
+
+        // Update color selection indicator position
+        function updateColorSelectionIndicator(block) {
+            // Get the inline style values directly
+            const left = block.style.left;
+            const top = block.style.top;
+            
+            // The color selection indicator is also centered with transform, so we use the same left and top values
+            colorSelection.style.left = left;
+            colorSelection.style.top = top;
+        }
+
+        // Handle color block clicks
+        colorBlocks.forEach(block => {
+            block.addEventListener('click', (e) => {
+                const bgColor = window.getComputedStyle(block).backgroundColor;
+                
+                // Convert rgb/rgba to hex
+                const rgbMatch = bgColor.match(/\d+/g);
+                if (rgbMatch && rgbMatch.length >= 3) {
+                    const r = parseInt(rgbMatch[0]);
+                    const g = parseInt(rgbMatch[1]);
+                    const b = parseInt(rgbMatch[2]);
+                    currentColor = `#${[r, g, b].map(x => {
+                        const hex = x.toString(16);
+                        return hex.length === 1 ? '0' + hex : hex;
+                    }).join('')}`;
+                    
+                    updateColorSelectionIndicator(block);
+                    updateBackgroundColor();
+                    updateOpacityGradient();
+                }
+            });
+        });
+
+        // Handle opacity slider
+        let isDragging = false;
+
+        function updateOpacityFromPosition(x) {
+            const sliderRect = opacitySlider.getBoundingClientRect();
+            const percentage = Math.max(0, Math.min(1, (x - sliderRect.left) / sliderRect.width));
+            currentOpacity = percentage;
+            
+            // Update selector position (right edge of selector should be at percentage position)
+            // The selector is 32px wide, so we position it so its right edge is at the percentage
+            const maxRight = sliderRect.width - 2; // 2px from right edge
+            const minRight = 2; // 2px from left edge
+            const selectorRight = maxRight - (percentage * (maxRight - minRight));
+            opacitySelector.style.right = `${selectorRight}px`;
+            
+            updateOpacityValue();
+            updateBackgroundColor();
+        }
+
+        opacitySlider.addEventListener('mousedown', (e) => {
+            isDragging = true;
+            e.preventDefault();
+            updateOpacityFromPosition(e.clientX);
+        });
+
+        opacitySlider.addEventListener('click', (e) => {
+            if (!isDragging) {
+                updateOpacityFromPosition(e.clientX);
+            }
+        });
+
+        document.addEventListener('mousemove', (e) => {
+            if (isDragging) {
+                e.preventDefault();
+                updateOpacityFromPosition(e.clientX);
+            }
+        });
+
+        document.addEventListener('mouseup', () => {
+            isDragging = false;
+        });
+
+        // Initialize
+        updateBackgroundColor();
+        updateOpacityGradient();
+        updateOpacityValue();
+        
+        // Set initial opacity selector position (100% = right side)
+        const sliderRect = opacitySlider.getBoundingClientRect();
+        opacitySelector.style.right = '2px'; // Position at right edge for 100% opacity
+        
+        // Set initial color selection indicator position (default selected color)
+        const defaultBlock = Array.from(colorBlocks).find(block => {
+            const bgColor = window.getComputedStyle(block).backgroundColor;
+            return bgColor.includes('58, 135, 253'); // #3a87fd in RGB
+        });
+        if (defaultBlock) {
+            updateColorSelectionIndicator(defaultBlock);
+        }
+    </script>
+</body>
+</html>
